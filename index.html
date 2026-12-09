@@ -5,8 +5,36 @@
     <title>HTML Academy: {{projectTitle}}</title>
   </head>
   <body>
+    <header class="main-header">
+      <nav class="nav">
+        <div class="navigation">
+          <a class="" href="">
+            <img class="logo-site" width="138" height="64" src="/images/svg/logo.svg" alt="Логотип сайта">
+          </a>
 
-    <p>Репозиторий создан для обучения на профессиональном онлайн‑курсе «<a href="https://htmlacademy.ru/intensive/htmlcss">HTML и CSS. Профессиональная вёрстка сайтов</a>».</p>
-
+          <ul class="navigation-list">
+            <li class="navigation-item current-link"><a class="navigation-link" href="./index.html">Главная</a></li>
+            <li class="navigation-item"><a class="navigation-link" href="#">О Седоне</a></li>
+            <li class="navigation-item"><a class="navigation-link" href="#">Гостинницы</a></li>
+          </ul>
+        </div>
+        <ul class="navigation-list navigation-user">
+          <li class="navigation-item">
+            <a class="navigation-link-user search-icon" href="#">
+              <span class="visually-hidden">Поиск</span>
+            </a>
+          </li>
+          <li class="navigation-item">
+            <a class="navigation-link-user favourite-icon" href="#">
+              <span class="visually-hidden">В избранном</span>
+              <span class="favourite-number">12</span>
+            </a>
+          </li>
+          <li class="navigation-item">
+            <button class="button-desired" type="button">Хочу сюда!</button>
+          </li>
+        </ul>
+      </nav>
+    </header>
   </body>
 </html>
