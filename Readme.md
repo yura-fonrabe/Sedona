@@ -2,6 +2,7 @@
 
 * Студент: [Юрий Фон-Рабе](https://htmlacademy.ru/profile/id2709385).
 * Наставник: `Неизвестно`.
+* Сайт: [Мой проект Седона](https://yura-fonrabe.github.io/Sedona/)
 
 <!-- ---
 
