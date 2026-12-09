@@ -1,16 +1,16 @@
 # Личный проект «Sedona»
 
-* Студент: [Юрий Фон-Рабе]({{userProfile}}).
+* Студент: [Юрий Фон-Рабе](https://htmlacademy.ru/profile/id2709385).
 * Наставник: `Неизвестно`.
 
----
+<!-- ---
 
 _Не удаляйте и не обращайте внимание на файлы:_<br>
 _`.editorconfig`, `.gitattributes`, `.gitignore`, `Contributing.md`, `Readme.md`._
 
 ---
 
-### Памятка
+<!-- ### Памятка
 
 #### 1. Зарегистрируйтесь на Гитхабе
 
@@ -32,7 +32,7 @@ _`.editorconfig`, `.gitattributes`, `.gitignore`, `Contributing.md`, `Readme.md`
 
 #### 4. Начинайте обучение!
 
----
+--- --> -->
 
 <a href="https://htmlacademy.ru/intensive/htmlcss"><img align="left" width="50" height="50" alt="HTML Academy" src="https://up.htmlacademy.ru/static/img/intensive/htmlcss/logo-for-github-2.png"></a>
 
