@@ -1,0 +1,108 @@
+@font-face {
+  font-family: "PT Sans";
+  font-style: normal;
+  font-weight: 400;
+  src: url("../fonts/ptsans-400.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "PT Sans";
+  font-style: normal;
+  font-weight: 700;
+  src: url("../fonts/ptsans-700.woff2") format("woff2");
+  font-display: swap;
+}
+
+body {
+  font-family: "PT Sans", sans-serif;
+  font-size: 22px;
+  line-height: 26px;
+  color: #333333;
+  background-color: #f2f2f2;
+}
+
+.hero {
+  width: 1200px;
+  height: 485px;
+  background-color: #82a2d2;
+  background-image:url(../images/png/divider.png),
+                    url(../images/jpeg/index-background.jpg);
+  background-position: bottom center;
+  background-repeat: no-repeat;
+  background-size: 100% auto, cover;
+}
+
+.hero-welcom {
+  display: block;
+  margin: 0 auto;
+}
+
+.header-block {
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 36px;
+  text-transform: uppercase;
+}
+
+.description-block {
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 26px;
+}
+
+.advantages-heading {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 28px;
+  text-transform: uppercase;
+}
+
+.description {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 21px;
+}
+
+.subscribe {
+  /* padding: 96px 258px 104px;
+  text-align: center; */
+}
+
+.subscribe-title {
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 36px;
+}
+
+.subscribe-text {
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 26px;
+}
+
+.sub-img {
+  background-color: #82B3D3;
+  background-image: url(../images/png/subscribe.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: #ffffff;
+}
+
+/* Страница Каталог */
+
+.header-inner {
+  background-color: #82B3D3;
+  background-image: url(../images/jpeg/catalog-background.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: #ffffff;
+}
+
+.pagination-link {
+  background-color: #82B3D3;
+}
+
+.pagination-link-current {
+  background-color: #fff;
+}
